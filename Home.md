@@ -25,7 +25,7 @@
 
 > Տվյալների բազզայի տեղադրում։
 
-Ծրագրի աշխատանքը ապահովում է **PostgreSQl** տվյալների բազզան այն տեղադրելու համար կարող եք այցել [այս](https://postgresapp.com/downloads.html) հղումով եթե ձեր Օպերացոն Համակարգը **MacOs** է  կամ անցեք [սրանով](https://www.postgresql.org/download/) ընտրելով ձեր ՕՀ։ Ներբեռնե՜լ **PostgreSQL 13-ը** կամ դրանից ավելի բարձր վերսիան։ Ներբեռնելուց հետո պետք է `create DATABASE webmarker_db;` ստեղծել ՏԲ **webmarker_db** անունով։ 
+Ծրագրի աշխատանքը ապահովում է **PostgreSQL** տվյալների բազզան այն տեղադրելու համար կարող եք այցել [այս](https://postgresapp.com/downloads.html) հղումով եթե ձեր Օպերացոն Համակարգը **MacOs** է  կամ անցեք [սրանով](https://www.postgresql.org/download/) ընտրելով ձեր ՕՀ։ Ներբեռնե՜լ **PostgreSQL 13-ը** կամ դրանից ավելի բարձր վերսիան։ Ներբեռնելուց հետո պետք է `create DATABASE webmarker_db;` ստեղծել ՏԲ **webmarker_db** անունով։ 
 
 <br>
 <br>
